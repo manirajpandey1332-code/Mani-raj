@@ -1,0 +1,6 @@
+{
+  "name": "RNS DPS",
+  "description": "School Management & Campus Companion for RNS Delhi Public School (CBSE, Nursery to Class 12)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
